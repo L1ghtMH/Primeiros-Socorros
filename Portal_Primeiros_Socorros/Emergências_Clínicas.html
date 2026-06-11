@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergências Clínicas</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Work Sans','Inter',Arial,Helvetica,sans-serif;
+    }
+
+    body{
+      background:#f4f7fa;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:#d62828;
+      color:white;
+      text-align:center;
+      padding:66px 20px;
+    }
+
+    .menu-btn{
+      position:absolute;
+      top:60px;
+      right:20px;
+      font-size:50px;
+      cursor:pointer;
+    }
+
+    .sidebar{
+      height:100%;
+      width:0;
+      position:fixed;
+      top:0;
+      right:0;
+      background:#003049;
+      overflow-x:hidden;
+      transition:0.4s;
+      padding-top:60px;
+      z-index:1000;
+    }
+
+    .sidebar a{
+      display:block;
+      padding:15px 25px;
+      color:white;
+      text-decoration:none;
+      font-size:20px;
+      border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+
+    .sidebar a:hover{
+      background:#03506f;
+      color:#fcbf49;
+    }
+
+    .close-btn{
+      position:absolute;
+      top:10px;
+      right:20px;
+      font-size:40px;
+      cursor:pointer;
+      color:white;
+    }
+
+    header h1{
+      font-size:45px;
+      margin-bottom:10px;
+    }
+
+  .banner{
+  background-image: url('Fotos/Emergências_Clínicas.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius:0 0 50px 50px;
+
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+    .banner h2{
+      background:rgba(0,0,0,0.6);
+      padding:20px;
+      border-radius:10px;
+      font-size:40px;
+    }
+
+  .logo{
+    position:absolute;
+    top:50px;
+    left:20px;
+    width:130px;
+    height:auto;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      margin-bottom:30px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card h2{
+      color:#d62828;
+      margin-bottom:15px;
+    }
+
+    .card ul{
+      margin-left:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      background:#003049;
+      color:white;
+      text-decoration:none;
+      padding:12px 20px;
+      border-radius:8px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#03506f;
+    }
+
+    footer{
+      background:#003049;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+  </style>
+</head>
+
+<body>
+    
+  <div id="menu" class="sidebar">
+
+    <span class="close-btn" onclick="fecharMenu()">&times;</span>
+    
+    <a href="Inicio.html">Inicio</a>
+    <a href="Avaliação_da_Vítima.html">Avaliação da Vítima</a>
+    <a href="Intoxicações_e_Envenenamentos.html">Intoxicações e Envenenamentos</a>
+    <a href="Suporte_Básico_de_Vida.html">Suporte Básico de Vida</a>
+    <a href="Hemorragias_e_Ferimentos.html">Hemorragias e Ferimentos</a>
+    <a href="Queimaduras.html">Queimaduras</a>
+    <a href="Fraturas_e_Lesões.html">Fraturas e Lesões</a>
+    <a href="Emergências_Clínicas.html">Emergências Clínicas</a>
+    <a href="Afogamento.html">Afogamento</a>
+    <a href="Transporte_da_Vítima.html">Transporte da Vítima</a>
+    <a href="Kit_de_Primeiros_Socorros.html">Kit de Primeiros Socorros</a>
+    <a href="Prevenção_de_Acidentes.html">Prevenção de Acidentes</a>
+
+  </div>
+
+  <header>
+
+<a href="Inicio.html">
+  <img src="Fotos/LogoSite.webp" alt="Logo" class="logo">
+</a>
+
+    <span class="menu-btn" onclick="abrirMenu()">☰</span>
+
+    <h1>Emergências Clínicas</h1>
+    <p>Informações essenciais para salvar vidas</p>
+
+  </header>
+
+  <section class="banner">
+    <h2>Conhecimento que pode salvar vidas </h2>
+  </section>
+
+  <div class="container">
+
+    <section class="card">
+
+      <h2>1. Desmaios</h2>
+
+<h3><li><p>O que fazer: Afaste a vítima de locais perigosos, deite-a de barriga para cima e eleve as pernas cerca de 20 cm a 30 cm acima do nível do tronco. Afrouxe roupas apertadas e vire a cabeça de lado para facilitar a respiração.</p></li><br>
+
+<li><p>O que não fazer: Não sacuda a pessoa, não dê tapas e não ofereça líquidos ou cheiros fortes (como álcool) para ela inalar.</p></li><br></h3>
+
+
+    </section>
+
+    <section class="card">
+
+      <h2>2. Convulsões</h2>
+
+<h3><li><p></p>O que fazer: Mantenha a calma. Afaste objetos cortantes ou duros ao redor e coloque um travesseiro ou casaco macio sob a cabeça da vítima. Vire a pessoa delicadamente de lado para evitar que ela se engasgue com a própria saliva.</p></li><br>
+
+<li><p></p>O que não fazer: Nunca tente segurar os movimentos da vítima, colocar o dedo ou objetos na boca dela.</p></li><br></h3>
+
+
+    </section>
+
+    <section class="card">
+
+      <h2>3. Crise Asmática</h2>
+
+<h3><li><p>O que fazer: Mantenha a vítima sentada em uma posição confortável, inclinada ligeiramente para frente. Ajude a acalmá-la e verifique se ela possui sua "bombinha" (broncodilatador), auxiliando-a na administração conforme a prescrição médica.</p></li><br>
+
+<li><p>O que não fazer: Não a deixe deitada de costas e não permita aglomerações que dificultem a ventilação no ambiente.</p></li><br></h3>
+
+
+    </section>
+
+    <section class="card">
+
+      <h2>4. Infarto e AVC</h2>
+
+<h3><li><p>Sinais de Infarto: Dor forte ou aperto no peito, que pode irradiar para o braço esquerdo, costas ou mandíbula.</p></li><br>
+
+<li><p>Sinais de AVC: Fraqueza ou paralisia em um lado do corpo, boca torta, dificuldade para falar ou confusão mental.</p></li><br>
+
+<li><p>O que fazer: Mantenha a vítima em repouso absoluto, sem realizar nenhum esforço físico. Ligue imediatamente para o socorro médico.</p></li><br>
+
+<li><p>O que não fazer: Não ofereça nenhum medicamento sem orientação médica e jamais permita que a pessoa dirija até o hospital.</p></li><br></h3>
+
+    </section>
+
+    <section class="card">
+
+      <h2>5. Hipoglicemia</h2>
+
+<h3><li><p>O que fazer: Se a pessoa estiver consciente e capaz de engolir, ofereça algo doce rapidamente para elevar o açúcar no sangue, como um copo de água com açúcar, suco de caixinha ou uma bala.</p></li><br>
+
+<li><p>O que não fazer: Não force alimentos ou líquidos caso a vítima esteja confusa, sonolenta ou desmaiada, pois há risco de engasgo. Se estiver inconsciente, acione o resgate imediatamente.</p></li><br></h3>
+
+    </section>
+
+        <section class="card">
+
+      <h2>Referências</h2>
+
+        <h3><li><p><a href="https://share.google/MCk6GQwCGKChG5S62" target="_blank">Prefeitura Municipal de Vitória da Conquista - PMVC</a></p></li></h3>
+        <h3><li><p><a href="https://share.google/rILm9FXvfov900zsV" target="_blank">CNN Brasil</a></p></li></h3>
+        <h3><li><p><a href="https://share.google/fvGRBZZSfA43Kgm0g" target="_blank">Hospital Santa Cruz </a></p></li></h3>
+              
+    </section>
+
+  </div>
+
+  <footer>
+    <p>Site Educativo sobre Primeiros Socorros © 2026</p>
+  </footer>
+
+  <script>
+
+    function abrirMenu(){
+      document.getElementById("menu").style.width = "260px";
+    }
+
+    function fecharMenu(){
+      document.getElementById("menu").style.width = "0";
+    }
+
+  </script>
+
+</body>
+</html>

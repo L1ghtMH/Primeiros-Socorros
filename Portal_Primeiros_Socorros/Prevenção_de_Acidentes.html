@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prevenção de Acidentes</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Work Sans','Inter',Arial,Helvetica,sans-serif;
+    }
+
+    body{
+      background:#f4f7fa;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:#d62828;
+      color:white;
+      text-align:center;
+      padding:66px 20px;
+    }
+
+    .menu-btn{
+      position:absolute;
+      top:60px;
+      right:20px;
+      font-size:50px;
+      cursor:pointer;
+    }
+
+    .sidebar{
+      height:100%;
+      width:0;
+      position:fixed;
+      top:0;
+      right:0;
+      background:#003049;
+      overflow-x:hidden;
+      transition:0.4s;
+      padding-top:60px;
+      z-index:1000;
+    }
+
+    .sidebar a{
+      display:block;
+      padding:15px 25px;
+      color:white;
+      text-decoration:none;
+      font-size:20px;
+      border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+
+    .sidebar a:hover{
+      background:#03506f;
+      color:#fcbf49;
+    }
+
+    .close-btn{
+      position:absolute;
+      top:10px;
+      right:20px;
+      font-size:40px;
+      cursor:pointer;
+      color:white;
+    }
+
+    header h1{
+      font-size:45px;
+      margin-bottom:10px;
+    }
+
+    .banner{
+      background-image: url('Fotos/Prevenção_de_Acidentes.jpg');
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      border-radius:0 0 50px 50px;
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+
+    .banner h2{
+      background:rgba(0,0,0,0.6);
+      padding:20px;
+      border-radius:10px;
+      font-size:40px;
+    }
+
+  .logo{
+    position:absolute;
+    top:50px;
+    left:20px;
+    width:130px;
+    height:auto;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      margin-bottom:30px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card h2{
+      color:#d62828;
+      margin-bottom:15px;
+    }
+
+    .card ul{
+      margin-left:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      background:#003049;
+      color:white;
+      text-decoration:none;
+      padding:12px 20px;
+      border-radius:8px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#03506f;
+    }
+
+    footer{
+      background:#003049;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+  </style>
+</head>
+
+<body>
+    
+  <div id="menu" class="sidebar">
+
+    <span class="close-btn" onclick="fecharMenu()">&times;</span>
+    
+    <a href="Inicio.html">Inicio</a>
+    <a href="Avaliação_da_Vítima.html">Avaliação da Vítima</a>
+    <a href="Intoxicações_e_Envenenamentos.html">Intoxicações e Envenenamentos</a>
+    <a href="Suporte_Básico_de_Vida.html">Suporte Básico de Vida</a>
+    <a href="Hemorragias_e_Ferimentos.html">Hemorragias e Ferimentos</a>
+    <a href="Queimaduras.html">Queimaduras</a>
+    <a href="Fraturas_e_Lesões.html">Fraturas e Lesões</a>
+    <a href="Emergências_Clínicas.html">Emergências Clínicas</a>
+    <a href="Afogamento.html">Afogamento</a>
+    <a href="Transporte_da_Vítima.html">Transporte da Vítima</a>
+    <a href="Kit_de_Primeiros_Socorros.html">Kit de Primeiros Socorros</a>
+    <a href="Prevenção_de_Acidentes.html">Prevenção de Acidentes</a>
+
+  </div>
+
+  <header>
+
+<a href="Inicio.html">
+  <img src="Fotos/LogoSite.webp" alt="Logo" class="logo">
+</a>
+
+    <span class="menu-btn" onclick="abrirMenu()">☰</span>
+
+    <h1>Prevenção de Acidentes</h1>
+    <p>Informações essenciais para salvar vidas</p>
+
+  </header>
+
+  <section class="banner">
+    <h2>Conhecimento que pode salvar vidas </h2>
+  </section>
+
+  <div class="container">
+
+    <section class="card">
+
+      <h2>1. Segurança Doméstica</h2>
+
+<li><p>O lar apresenta riscos invisíveis que podem ser controlados com proteção física.</p></li><br>
+
+<li><p>Cozinha: Cabos de panelas sempre virados para dentro do fogão.</p></li><br>
+
+<li><p>Quedas: Redes de proteção instaladas em todas as janelas e sacadas.</p></li><br>
+
+<li><p>Químicos: Produtos de limpeza guardados em armários altos e trancados.</p></li><br>
+
+<li><p>Eletricidade: Protetores de plástico inseridos em todas as tomadas baixas.</p></li><br>
+
+<li><p>Banheiro: Tapetes antiderrapantes dentro e fora do box do chuveiro.</p></li><br>
+
+
+    </section>
+
+    <section class="card">
+
+      <h2>2. Segurança no Trânsito</h2>
+
+<li><p>A direção defensiva e o respeito às normas protegem motoristas e pedestres.</p></li><br>
+
+<li><p>Cinto: Uso obrigatório para todos os ocupantes do veículo.</p></li><br>
+
+<li><p>Crianças: Cadeirinhas adequadas para a idade e presas corretamente.</p></li><br>
+
+<li><p>Celular: Proibido manusear ou olhar o aparelho enquanto dirige.</p></li><br>
+
+<li><p>Álcool: Tolerância zero para a combinação de bebida e direção.</p></li><br>
+
+<li><p>Pedestres: Travessia sempre na faixa e atenção aos pontos cegos.</p></li><br>
+
+
+    </section>
+
+    <section class="card">
+
+      <h2>3. Acidentes Escolares e Esportivos</h2>
+
+<li><p>O ambiente escolar e a prática de esportes exigem supervisão e equipamentos corretos.</p></li><br>
+
+<li><p>Equipamento: Uso de capacete, joelheiras e cotoveleiras em esportes.</p></li><br>
+
+<li><p>Supervisão: Inspetores presentes nos horários de recreio e saída.</p></li><br>
+
+<li><p>Estrutura: Cantos de móveis escolares protegidos por quinas macias.</p></li><br>
+
+<li><p>Hidratação: Consumo constante de água para evitar desmaios e cãibras.</p></li><br>
+
+<li><p>Aquecimento: Exercícios leves antes de iniciar qualquer atividade física.</p></li><br>
+
+    </section>
+
+    <section class="card">
+
+      <h2>Referências</h2>
+
+        <h3><li><p><a href="https://share.google/mzH1KlUZ8MqUDyutK" target="_blank">meutudo.blog</a></p></li>
+        <li><p><a href="https://share.google/W3IrbrEOYkQpL2AZU" target="_blank">Hunter Consultoria em Gestão de Segurança</a></p></li></h3>
+
+    </section>
+
+  </div>
+
+  <footer>
+    <p>Site Educativo sobre Primeiros Socorros © 2026</p>
+  </footer>
+
+  <script>
+
+    function abrirMenu(){
+      document.getElementById("menu").style.width = "260px";
+    }
+
+    function fecharMenu(){
+      document.getElementById("menu").style.width = "0";
+    }
+
+  </script>
+
+</body>
+</html>

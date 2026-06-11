@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intoxicações e Envenenamentos</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Work Sans','Inter',Arial,Helvetica,sans-serif;
+    }
+
+    body{
+      background:#f4f7fa;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:#d62828;
+      color:white;
+      text-align:center;
+      padding:66px 20px;
+    }
+
+    .menu-btn{
+      position:absolute;
+      top:60px;
+      right:20px;
+      font-size:50px;
+      cursor:pointer;
+    }
+
+    .sidebar{
+      height:100%;
+      width:0;
+      position:fixed;
+      top:0;
+      right:0;
+      background:#003049;
+      overflow-x:hidden;
+      transition:0.4s;
+      padding-top:60px;
+      z-index:1000;
+    }
+
+    .sidebar a{
+      display:block;
+      padding:15px 25px;
+      color:white;
+      text-decoration:none;
+      font-size:20px;
+      border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+
+    .sidebar a:hover{
+      background:#03506f;
+      color:#fcbf49;
+    }
+
+    .close-btn{
+      position:absolute;
+      top:10px;
+      right:20px;
+      font-size:40px;
+      cursor:pointer;
+      color:white;
+    }
+
+    header h1{
+      font-size:45px;
+      margin-bottom:10px;
+    }
+
+  .banner{
+  background-image: url('Fotos/Intoxicações_e_Envenenamentos.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius:0 0 50px 50px;
+
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+    .banner h2{
+      background:rgba(0,0,0,0.6);
+      padding:20px;
+      border-radius:10px;
+      font-size:40px;
+    }
+
+  .logo{
+    position:absolute;
+    top:50px;
+    left:20px;
+    width:130px;
+    height:auto;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      margin-bottom:30px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card h2{
+      color:#d62828;
+      margin-bottom:15px;
+    }
+
+    .card ul{
+      margin-left:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      background:#003049;
+      color:white;
+      text-decoration:none;
+      padding:12px 20px;
+      border-radius:8px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#03506f;
+    }
+
+    footer{
+      background:#003049;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+  </style>
+</head>
+
+<body>
+    
+  <!-- MENU -->
+  <div id="menu" class="sidebar">
+
+    <span class="close-btn" onclick="fecharMenu()">&times;</span>
+    
+    <a href="Inicio.html">Inicio</a>
+    <a href="Avaliação_da_Vítima.html">Avaliação da Vítima</a>
+    <a href="Intoxicações_e_Envenenamentos.html">Intoxicações e Envenenamentos</a>
+    <a href="Suporte_Básico_de_Vida.html">Suporte Básico de Vida</a>
+    <a href="Hemorragias_e_Ferimentos.html">Hemorragias e Ferimentos</a>
+    <a href="Queimaduras.html">Queimaduras</a>
+    <a href="Fraturas_e_Lesões.html">Fraturas</a>
+    <a href="Emergências_Clínicas.html">Emergências</a>
+    <a href="Afogamento.html">Afogamento</a>
+    <a href="Transporte_da_Vítima.html">Transporte da Vítima</a>
+    <a href="Kit_de_Primeiros_Socorros.html">Kit de Primeiros Socorros</a>
+    <a href="Prevenção_de_Acidentes.html">Prevenção de Acidentes</a>
+
+  </div>
+
+  <header>
+
+<a href="Inicio.html">
+  <img src="Fotos/LogoSite.webp" alt="Logo" class="logo">
+</a>
+  
+    <span class="menu-btn" onclick="abrirMenu()">☰</span>
+
+    <h1>Intoxicações e Envenenamentos</h1>
+    <p>Informações essenciais para salvar vidas</p>
+
+  </header>
+
+  <section class="banner">
+  <h2>Conhecimento que pode salvar vidas </h2>
+    </section>
+
+  <div class="container">
+
+    
+    <section class="card">
+
+      <h2>1. Intoxicação Alimentar</h2>
+
+<li><p>Sintomas: Náuseas, vômitos, dor abdominal e diarreia.</p></li><br>
+
+<p><strong>Medidas Imediatas:</strong></p><br>
+
+<li><p>Hidratação: Beba bastante água, soro caseiro ou água de coco para repor os líquidos perdidos.</p></li><br>
+
+<li><p>Alimentação: Evite laticínios, frituras e alimentos gordurosos. Dê preferência a alimentos leves (torradas, bananas, arroz).</p></li><br>
+
+<li><p>Atenção: Se houver febre alta, sangue nas fezes ou vômitos persistentes que impeçam a ingestão de líquidos, procure atendimento médico urgente.</p></li><br>
+
+
+    </section>
+
+    <section class="card">
+
+      <h2>2. Produtos Químicos</h2>
+
+<li><p>Sintomas: Queimaduras na pele, dificuldade respiratória, desmaio e confusão mental.</p></li><br>
+
+<p><strong>Medidas Imediatas:</strong></p><br>
+
+<li><p>Ingestão: NÃO provoque vômito, pois pode queimar o esôfago, e não dê água ou leite. Guarde o rótulo ou a embalagem do produto para mostrar ao médico.</p></li><br>
+
+<li><p>Contato com a Pele/Olhos: Lave a área atingida em abundância com água corrente por pelo menos 15 minutos.</p></li><br>
+
+<li><p>Inalação: Remova a vítima para um local aberto e bem ventilado. Se estiver inconsciente, deite-a de lado para evitar asfixia.</p></li><br>
+
+
+    </section>
+
+    <section class="card">
+
+      <h2>3. Picadas de Animais Peçonhentos (Cobras, Aranhas, Escorpiões)
+</h2>
+
+<li><p>Sintomas: Dor imediata, inchaço, vermelhidão e, em casos graves, suor, vômitos e alterações na respiração.</p></li><br>
+
+<p><strong>Medidas Imediatas:</strong></p><br>
+
+<li><p>Repouso: Mantenha a vítima deitada e o mais imóvel possível para retardar a ação do veneno.</p></li><br>
+
+<li><p>Higiene: Lave o local da picada apenas com água e sabão.</p></li><br>
+
+<li><p>Acessórios: Retire anéis, relógios e pulseiras que possam garrotear e dificultar a circulação caso o membro inche.</p></li><br>
+
+<li><p>O que NÃO fazer: Não faça torniquetes, não corte, não perfure nem tente chupar o veneno.</p></li><br>
+
+<li><p>Identificação: Se possível, tire uma foto do animal ou memorize suas características (cor, tamanho, manchas) para ajudar a equipe médica a escolher o soro antiveneno correto.</p></li><br>
+
+    </section>
+
+        <section class="card">
+
+      <h2>Referências</h2>
+
+        <h3><li><p><a href="https://share.google/zCf6QF8VCcBpvJxVX" target="_blank">Escola de Governo do Distrito Federal</a></p></li>
+        <h3><li><p><a href="https://youtu.be/1StNbHQGtQE?si=aKS_spglp8CdNloN" target="_blank">YouTube - Ministério da Saúde</a></p></li>
+        <h3><li><p><a href="https://share.google/Tzqe8WMm77it2gQLg" target="_blank">FMVA Unesp</a></p></li></h3>
+              
+    </section>
+
+  </div>
+
+  <footer>
+    <p>Site Educativo sobre Primeiros Socorros © 2026</p>
+  </footer>
+
+  <script>
+
+    function abrirMenu(){
+      document.getElementById("menu").style.width = "260px";
+    }
+
+    function fecharMenu(){
+      document.getElementById("menu").style.width = "0";
+    }
+
+  </script>
+
+</body>
+</html>

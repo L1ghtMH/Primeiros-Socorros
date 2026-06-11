@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transporte da Vítima</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Work Sans','Inter',Arial,Helvetica,sans-serif;
+    }
+
+    body{
+      background:#f4f7fa;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:#d62828;
+      color:white;
+      text-align:center;
+      padding:66px 20px;
+    }
+
+    .menu-btn{
+      position:absolute;
+      top:60px;
+      right:20px;
+      font-size:50px;
+      cursor:pointer;
+    }
+
+    .sidebar{
+      height:100%;
+      width:0;
+      position:fixed;
+      top:0;
+      right:0;
+      background:#003049;
+      overflow-x:hidden;
+      transition:0.4s;
+      padding-top:60px;
+      z-index:1000;
+    }
+
+    .sidebar a{
+      display:block;
+      padding:15px 25px;
+      color:white;
+      text-decoration:none;
+      font-size:20px;
+      border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+
+    .sidebar a:hover{
+      background:#03506f;
+      color:#fcbf49;
+    }
+
+    .close-btn{
+      position:absolute;
+      top:10px;
+      right:20px;
+      font-size:40px;
+      cursor:pointer;
+      color:white;
+    }
+
+    header h1{
+      font-size:45px;
+      margin-bottom:10px;
+    }
+
+  .banner{
+  background-image: url('Fotos/382846237.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius:0 0 50px 50px;
+
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+    .banner h2{
+      background:rgba(0,0,0,0.6);
+      padding:20px;
+      border-radius:10px;
+      font-size:40px;
+    }
+
+  .logo{
+    position:absolute;
+    top:50px;
+    left:20px;
+    width:130px;
+    height:auto;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      margin-bottom:30px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card h2{
+      color:#d62828;
+      margin-bottom:15px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      background:#003049;
+      color:white;
+      text-decoration:none;
+      padding:12px 20px;
+      border-radius:8px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#03506f;
+    }
+
+    footer{
+      background:#003049;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+  </style>
+</head>
+
+<body>
+    
+  <div id="menu" class="sidebar">
+
+    <span class="close-btn" onclick="fecharMenu()">&times;</span>
+    
+    <a href="Inicio.html">Inicio</a>
+    <a href="Avaliação_da_Vítima.html">Avaliação da Vítima</a>
+    <a href="Intoxicações_e_Envenenamentos.html">Intoxicações e Envenenamentos</a>
+    <a href="Suporte_Básico_de_Vida.html">Suporte Básico de Vida</a>
+    <a href="Hemorragias_e_Ferimentos.html">Hemorragias e Ferimentos</a>
+    <a href="Queimaduras.html">Queimaduras</a>
+    <a href="Fraturas_e_Lesões.html">Fraturas e Lesões</a>
+    <a href="Emergências_Clínicas.html">Emergências Clínicas</a>
+    <a href="Afogamento.html">Afogamento</a>
+    <a href="Transporte_da_Vítima.html">Transporte da Vítima</a>
+    <a href="Kit_de_Primeiros_Socorros.html">Kit de Primeiros Socorros</a>
+    <a href="Prevenção_de_Acidentes.html">Prevenção de Acidentes</a>
+
+  </div>
+
+  <header>
+
+<a href="Inicio.html">
+  <img src="Fotos/LogoSite.webp" alt="Logo" class="logo">
+</a>
+  
+    <span class="menu-btn" onclick="abrirMenu()">☰</span>
+
+    <h1>Transporte da Vítima</h1>
+    <p>Informações essenciais para salvar vidas</p>
+
+  </header>
+
+  <section class="banner">
+    <h2>Conhecimento que pode salvar vidas </h2>
+  </section>
+
+  <div class="container">
+
+    <section class="card">
+
+      <h2>1. Cuidados ao Movimentar Feridos</h2>
+
+<li><p>Antes de qualquer movimento, certifique-se de que a cena é segura para você e para a vítima.</p></li><br>
+
+<li><p>Avaliação prévia: Verifique a consciência, respiração e presença de sangramentos graves.</p></li><br>
+
+<li><p>Suspeita de trauma: Em caso de acidentes de trânsito ou quedas, evite mover a vítima a menos que haja risco iminente (ex: incêndio). Mantenha sempre a cabeça, o pescoço e o tronco alinhados.</p></li><br>
+
+<li><p>Comunicação: Se a vítima estiver consciente, explique o que será feito antes de iniciar o transporte.</p></li><br>
+
+    </section>
+
+    <section class="card">
+
+      <h2>2. Técnicas de Remoção</h2>
+
+<li><p>A regra de ouro é: só remova a vítima se o local oferecer risco ou se for impossível o acesso da equipe médica.</p></li><br>
+
+<li><p>Muleta Humana (Apoio simples): Ideal para vítimas conscientes, com lesões leves ou tonturas, mas que ainda conseguem andar. O socorrista passa o braço da vítima por trás do seu pescoço e apoia a cintura do acidentado.</p></li><br>
+
+<li><p>Transporte em Cadeirinha: Usado em vítimas conscientes e sem traumas graves. Dois socorristas posicionam-se lado a lado, seguram os próprios punhos para formar um assento e levantam a vítima, que deve passar os braços pelos pescoços dos socorristas.</p></li><br>
+
+<li><p>Chave de Rautek: Técnica de extração rápida de dentro de veículos (em casos de risco de incêndio). O socorrista passa os braços por baixo das axilas da vítima, segura o antebraço dela e a arrasta com o tronco estabilizado.</p></li><br>
+
+<li><p>Uso de Prancha Longa: Obrigatório para vítimas politraumatizadas ou com suspeita de lesão na coluna cervical. Exige no mínimo 4 socorristas para fazer o rolamento em bloco e a fixação com tirantes.</p></li><br>
+
+
+    </section>
+
+    <section class="card">
+
+      <h2>3. Posição Lateral de Segurança (PLS)</h2>
+
+<li><p>A PLS protege a via aérea, impedindo que a língua bloqueie a respiração e permitindo o escoamento de fluidos (como saliva ou vômito).</p></li><br> 
+
+<p><strong>Como realizar:</strong></p><br>
+
+<li><p>Prepare: Deite a vítima de barriga para cima, com as pernas estendidas. Remova objetos pontiagudos ou volumosos dos bolsos e tire os óculos.</p></li><br>
+
+<li><p>Braço: Dobre o braço da vítima que está mais próximo de você, formando um ângulo de 
+90 graus (palma da mão para cima).</p></li><br>
+
+<li><p>Mão e Perna: Pegue o outro braço da vítima, cruze sobre o peito e coloque o dorso da mão dela contra a bochecha (do seu lado). Com a outra mão, segure o joelho da perna mais distante e levante-o, deixando o pé apoiado no chão.</p></li><br>
+
+<li><p>Giro: Puxe o joelho da vítima em sua direção, rolando-a para o seu lado (mantendo a mão da vítima sob a bochecha para apoiar a cabeça).</p></li><br>
+
+<li><p>Estabilize: Ajuste a perna que foi dobrada para que o quadril e o joelho fiquem flexionados a 
+90 graus, garantindo estabilidade. Incline levemente a cabeça da vítima para trás para garantir a passagem de ar.</p></li><br>
+
+    </section>
+
+        <section class="card">
+
+      <h2>Referências</h2>
+
+        <h3><li><p><a href="https://share.google/IriCjouTMs3O0vvs7" target="_blank">Tua Saúde</a></p></li>
+        <h3><li><p><a href="https://share.google/VgL18EdrI2YXlND11" target="_blank">Fundação Oswaldo Cruz (Fiocruz)</a></p></li></h3>
+              
+    </section>
+
+  </div>
+
+  <footer>
+    <p>Site Educativo sobre Primeiros Socorros © 2026</p>
+  </footer>
+
+  <script>
+
+    function abrirMenu(){
+      document.getElementById("menu").style.width = "260px";
+    }
+
+    function fecharMenu(){
+      document.getElementById("menu").style.width = "0";
+    }
+
+  </script>
+
+</body>
+</html>
